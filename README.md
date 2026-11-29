@@ -4,6 +4,8 @@
 
 FireBlast2IceLance is a tiny World of Warcraft addon for the Forever client. In Forever, Fire Blast and Ice Lance share a cooldown, but Blizzard's Cooldown Manager lets you pick only Fire Blast. A frost mage then watches a Fire Blast icon for a spell they hardly ever press. This addon shows the Ice Lance icon there instead.
 
+![The Cooldown Manager with the Ice Lance icon in place of Fire Blast](docs/screenshot.png)
+
 ---
 
 **Project status:** Early version, before 0.1.
