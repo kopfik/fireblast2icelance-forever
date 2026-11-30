@@ -52,6 +52,18 @@ local ICONS = {
 
 On the left is the spell as the Cooldown Manager shows it, on the right the spell whose picture to show instead. To add another pair, add one line in the same form, for example `["Spell A"] = "Spell B",`, save the file and type `/reload`. The names must be the **English** spell names, written exactly as in the game.
 
+## New version notice
+
+When someone in your guild has a newer FireBlast2IceLance than you, you get one line in the chat, once per session:
+
+```
+FireBlast2IceLance: a newer version 0.3 is out (you have 0.2). Download it from https://github.com/kopfik/fireblast2icelance-forever
+```
+
+How it works: after login, FireBlast2IceLance tells its version number to the other copies of FireBlast2IceLance in your guild, in a hidden addon message (players do not see these in the chat). Whoever has a newer one tells it back. Nothing is downloaded or installed by itself, the game does not let addons do that. You update the same way as you installed it.
+
+This works only in a guild, and only from this version (0.2) on: older versions do not take part.
+
 ## Questions and problems
 
 **The icon is still Fire Blast.**
