@@ -54,15 +54,15 @@ On the left is the spell as the Cooldown Manager shows it, on the right the spel
 
 ## New version notice
 
-When someone in your guild has a newer FireBlast2IceLance than you, you get one line in the chat, once per session:
+When someone in your guild or in your group has a newer FireBlast2IceLance than you, you get one line in the chat, once per session:
 
 ```
 FireBlast2IceLance: a newer version 0.3 is out (you have 0.2). Download it from https://github.com/kopfik/fireblast2icelance-forever
 ```
 
-How it works: after login, FireBlast2IceLance tells its version number to the other copies of FireBlast2IceLance in your guild, in a hidden addon message (players do not see these in the chat). Whoever has a newer one tells it back. Nothing is downloaded or installed by itself, the game does not let addons do that. You update the same way as you installed it.
+How it works: after login, FireBlast2IceLance tells its version number to the other copies of FireBlast2IceLance in your guild, and when you join a group also to those in it (party, raid), in a hidden addon message (players do not see these in the chat). Whoever has a newer one tells it back. Nothing is downloaded or installed by itself, the game does not let addons do that. You update the same way as you installed it.
 
-This works only in a guild, and only from this version (0.2) on: older versions do not take part.
+This works only in a guild or a group, and only from version 0.2 on (in a group from version 0.3 on): older versions do not take part.
 
 ## Questions and problems
 
