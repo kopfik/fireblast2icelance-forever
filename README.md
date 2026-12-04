@@ -1,5 +1,9 @@
 # FireBlast2IceLance (WoW Forever)
 
+## Development has ended here. This addon moved to [petynkaddons-forever](https://github.com/kopfik/petynkaddons-forever).
+
+**This repository is no longer updated. Download the current version from https://github.com/kopfik/petynkaddons-forever**
+
 **Shows the Ice Lance icon instead of Fire Blast in Blizzard's Cooldown Manager.**
 
 FireBlast2IceLance is a tiny World of Warcraft addon for the Forever client. It does one thing: it changes a picture.
